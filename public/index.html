@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lightning Bingo</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+    button {
+      padding: 20px 40px;
+      font-size: 24px;
+      background-color: #00a1e0;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #007bb5;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="playGame()">Click to Play Bingo</button>
+
+  <script>
+    function playGame() {
+      window.location.href = '/open-bingo';
+    }
+  </script>
+</body>
+</html>
